@@ -5,38 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e680209b-9e1c-43e3-ab18-bcf8b2b21b89" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex028.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex029.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex030.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MP3EU.mp3" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/MP3EU.mp3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Operações aritimeticas.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/Operações aritimeticas.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex001.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex001.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex002.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex002.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex003.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex003.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex004.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex004.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex005.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex005.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex006.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex006.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex007.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex007.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex008.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex008.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex009.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex009.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex010.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex010.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex011.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex011.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex012.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex012.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex013.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex013.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex014.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex014.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex015.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex015.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex016.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex016.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex017.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex017.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex018.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex018.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex019.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex019.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex020.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex020.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex021.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex021.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex022.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex022.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex023.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex023.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex024.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex024.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex025.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex025.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex026.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex026.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ex027.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercicios/ex027.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -141,6 +111,7 @@
     "Python.ex027.executor": "Run",
     "Python.ex028.executor": "Run",
     "Python.ex029.executor": "Run",
+    "Python.ex030.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -186,6 +157,7 @@
       <workItem from="1795818218207" duration="139000" />
       <workItem from="1795818368458" duration="457000" />
       <workItem from="1795822256310" duration="1650000" />
+      <workItem from="1795920896013" duration="1542000" />
     </task>
     <servers />
   </component>
@@ -196,6 +168,7 @@
     <SUITE FILE_PATH="coverage/Exercicios$ex027.coverage" NAME="ex027 Coverage Results" MODIFIED="1795658537363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Exercicios$ex021.coverage" NAME="ex021 Coverage Results" MODIFIED="1795380419773" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Exercicios$ex028.coverage" NAME="ex028 Coverage Results" MODIFIED="1795822674203" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
+    <SUITE FILE_PATH="coverage/Exercicios$ex030.coverage" NAME="ex030 Coverage Results" MODIFIED="1795922362229" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
     <SUITE FILE_PATH="coverage/Exercicios$ex018.coverage" NAME="ex018 Coverage Results" MODIFIED="1795378186421" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Exercicios$ex020.coverage" NAME="ex020 Coverage Results" MODIFIED="1795379701831" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Exercicios$ex024.coverage" NAME="ex024 Coverage Results" MODIFIED="1795818800266" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
