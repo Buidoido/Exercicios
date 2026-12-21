@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="AutoImportSettings">
-    <option name="autoReloadType" value="ALL" />
+    <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e680209b-9e1c-43e3-ab18-bcf8b2b21b89" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex049.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex050.py" afterDir="false" />
+    <list default="true" id="0296b4cd-c69c-471d-a545-12a2dfc8a32d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex051.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/discord.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -24,70 +24,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="NextEditCompletionFeaturesState">
-    <decayedCancelled>
-      <entry key="MS100" value="1.000000000000233" />
-      <entry key="MS500" value="1.007123938166102" />
-      <entry key="S2" value="1.6620821097653233" />
-      <entry key="S5" value="2.639206037073926" />
-      <entry key="S10" value="3.2303710994585098" />
-      <entry key="S30" value="5.8001342600055805" />
-      <entry key="S60" value="14.62655953703791" />
-      <entry key="M2" value="34.19621179108442" />
-      <entry key="M5" value="77.41743056752033" />
-      <entry key="M10" value="128.74154903358715" />
-      <entry key="M15" value="174.23572472475402" />
-      <entry key="M30" value="301.8769068945019" />
-      <entry key="H1" value="485.7217876348099" />
-      <entry key="H2" value="663.7472345008488" />
-      <entry key="H4" value="791.94874491179" />
-      <entry key="D1" value="927.2042844004042" />
-      <entry key="W1" value="953.5167608027359" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.033314851929251E-252" />
-      <entry key="S10" value="1.0165209564884291E-126" />
-      <entry key="S30" value="1.006621814395064E-42" />
-      <entry key="S60" value="1.0365714257965453E-21" />
-      <entry key="M2" value="3.750754066182836E-11" />
-      <entry key="M5" value="9.878867245491959E-5" />
-      <entry key="M10" value="0.01550570031011929" />
-      <entry key="M15" value="0.0869168561233889" />
-      <entry key="M30" value="0.5016009797115962" />
-      <entry key="H1" value="1.2207670337369418" />
-      <entry key="H2" value="1.911310858577395" />
-      <entry key="H4" value="2.393799023991344" />
-      <entry key="D1" value="2.8891021709805624" />
-      <entry key="W1" value="2.983897283264141" />
-    </decayedSelected>
-    <decayedShown>
-      <entry key="MS100" value="0.9794202975870924" />
-      <entry key="MS500" value="1.0006983490456602" />
-      <entry key="S2" value="1.522094834755273" />
-      <entry key="S5" value="2.458591823921169" />
-      <entry key="S10" value="3.095822776108809" />
-      <entry key="S30" value="5.733162073453079" />
-      <entry key="S60" value="14.566545704185943" />
-      <entry key="M2" value="34.12558226222891" />
-      <entry key="M5" value="77.34098190957124" />
-      <entry key="M10" value="128.68418407293618" />
-      <entry key="M15" value="174.25180133776402" />
-      <entry key="M30" value="302.3119660753178" />
-      <entry key="H1" value="486.8880015996589" />
-      <entry key="H2" value="665.6213659251276" />
-      <entry key="H4" value="794.3204649823914" />
-      <entry key="D1" value="930.0891015157007" />
-      <entry key="W1" value="956.500029232687" />
-    </decayedShown>
-  </component>
   <component name="ProjectColorInfo">{
-  &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 7
 }</component>
-  <component name="ProjectId" id="3MRZZ7U0fue2uqPeEFjcLx7yIa8" />
+  <component name="ProjectId" id="3NidN2r4YGr01uZkvdeiczcwIHv" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
@@ -98,63 +38,19 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.ex016.executor": "Run",
-    "Python.ex017.executor": "Run",
-    "Python.ex018.executor": "Run",
-    "Python.ex019.executor": "Run",
-    "Python.ex020.executor": "Run",
-    "Python.ex021.executor": "Run",
-    "Python.ex022.executor": "Run",
-    "Python.ex023.executor": "Run",
-    "Python.ex024.executor": "Run",
-    "Python.ex025.executor": "Run",
-    "Python.ex026.executor": "Run",
-    "Python.ex027.executor": "Run",
-    "Python.ex028.executor": "Run",
-    "Python.ex029.executor": "Run",
-    "Python.ex030.executor": "Run",
-    "Python.ex031.executor": "Run",
-    "Python.ex032.executor": "Run",
-    "Python.ex033.executor": "Run",
-    "Python.ex034.executor": "Run",
-    "Python.ex035.executor": "Run",
-    "Python.ex036.executor": "Run",
-    "Python.ex037.executor": "Run",
-    "Python.ex038.executor": "Run",
-    "Python.ex039.executor": "Run",
-    "Python.ex040.executor": "Run",
-    "Python.ex041.executor": "Run",
-    "Python.ex042.executor": "Run",
-    "Python.ex043.executor": "Run",
-    "Python.ex044.executor": "Run",
-    "Python.ex045.executor": "Run",
-    "Python.ex046.executor": "Run",
-    "Python.ex047.executor": "Run",
-    "Python.ex048.executor": "Run",
-    "Python.ex049.executor": "Run",
-    "Python.ex050.executor": "Run",
-    "Python.test.executor": "Run",
+    "Python.ex051.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
     "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\josei\PycharmProjects\Exercicios\Exercicios" />
-    </key>
-  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -164,59 +60,15 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="e680209b-9e1c-43e3-ab18-bcf8b2b21b89" name="Changes" comment="" />
-      <created>1795315392316</created>
+      <changelist id="0296b4cd-c69c-471d-a545-12a2dfc8a32d" name="Changes" comment="" />
+      <created>1797733777674</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795315392316</updated>
-      <workItem from="1795315393335" duration="388000" />
-      <workItem from="1795377251618" duration="3495000" />
-      <workItem from="1795477547877" duration="522000" />
-      <workItem from="1795567839849" duration="2072000" />
-      <workItem from="1795654189954" duration="4560000" />
-      <workItem from="1795712558206" duration="948000" />
-      <workItem from="1795721246142" duration="912000" />
-      <workItem from="1795818218207" duration="139000" />
-      <workItem from="1795818368458" duration="457000" />
-      <workItem from="1795822256310" duration="1650000" />
-      <workItem from="1795920896013" duration="1542000" />
-      <workItem from="1795961753389" duration="10186000" />
-      <workItem from="1796090159348" duration="12000" />
-      <workItem from="1796345719174" duration="71000" />
-      <workItem from="1796349462219" duration="77000" />
-      <workItem from="1796510543512" duration="669000" />
-      <workItem from="1796511692372" duration="31000" />
-      <workItem from="1796777434374" duration="12000" />
-      <workItem from="1796779543556" duration="3454000" />
-      <workItem from="1796863545117" duration="3992000" />
+      <updated>1797733777674</updated>
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Exercicios$ex031.coverage" NAME="ex031 Coverage Results" MODIFIED="1795965231745" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex027.coverage" NAME="ex027 Coverage Results" MODIFIED="1795658537363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex021.coverage" NAME="ex021 Coverage Results" MODIFIED="1795380419773" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex034.coverage" NAME="ex034 Coverage Results" MODIFIED="1795970930567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex030.coverage" NAME="ex030 Coverage Results" MODIFIED="1795922362229" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex028.coverage" NAME="ex028 Coverage Results" MODIFIED="1795822674203" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex033.coverage" NAME="ex033 Coverage Results" MODIFIED="1795968938810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex018.coverage" NAME="ex018 Coverage Results" MODIFIED="1795378186421" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex020.coverage" NAME="ex020 Coverage Results" MODIFIED="1795379701831" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex024.coverage" NAME="ex024 Coverage Results" MODIFIED="1795818800266" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex037.coverage" NAME="ex037 Coverage Results" MODIFIED="1796866957382" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex019.coverage" NAME="ex019 Coverage Results" MODIFIED="1795379329448" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex029.coverage" NAME="ex029 Coverage Results" MODIFIED="1795823749639" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex016.coverage" NAME="ex016 Coverage Results" MODIFIED="1795315699866" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex032.coverage" NAME="ex032 Coverage Results" MODIFIED="1795966975962" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex036.coverage" NAME="ex036 Coverage Results" MODIFIED="1796782246508" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex023.coverage" NAME="ex023 Coverage Results" MODIFIED="1795654299945" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex025.coverage" NAME="ex025 Coverage Results" MODIFIED="1796866213023" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex017.coverage" NAME="ex017 Coverage Results" MODIFIED="1795377752928" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex035.coverage" NAME="ex035 Coverage Results" MODIFIED="1795972579384" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Exercicios" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex026.coverage" NAME="ex026 Coverage Results" MODIFIED="1795656763134" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Exercicios$ex022.coverage" NAME="ex022 Coverage Results" MODIFIED="1795713163519" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
