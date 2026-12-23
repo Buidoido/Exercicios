@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0296b4cd-c69c-471d-a545-12a2dfc8a32d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex052.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex053.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex054.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex055.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/discord.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,10 +43,12 @@
     "Python.ex052.executor": "Run",
     "Python.ex053.executor": "Run",
     "Python.ex054.executor": "Run",
+    "Python.ex055.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
