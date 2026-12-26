@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0296b4cd-c69c-471d-a545-12a2dfc8a32d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Exercicios/ex059.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex060.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exercicios/ex061.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,6 +48,8 @@
     "Python.ex057.executor": "Run",
     "Python.ex058.executor": "Run",
     "Python.ex059.executor": "Run",
+    "Python.ex060.executor": "Run",
+    "Python.ex061.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
